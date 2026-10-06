@@ -1,0 +1,73 @@
+split,division,horizon_weeks,division_weeks,mean_admitted,mae_last_value,mae_same_week_last_year
+validation,Barishal,1,52,414.6,69.4,247.0
+validation,Barishal,2,52,414.6,113.6,247.0
+validation,Barishal,3,52,414.6,158.3,247.0
+validation,Barishal,4,52,414.6,198.9,247.0
+validation,Chattogram,1,52,288.8,48.7,95.3
+validation,Chattogram,2,52,288.8,72.2,95.3
+validation,Chattogram,3,52,288.8,94.9,95.3
+validation,Chattogram,4,52,288.8,115.3,95.3
+validation,Dhaka,1,52,943.9,165.3,374.7
+validation,Dhaka,2,52,943.9,296.7,374.7
+validation,Dhaka,3,52,943.9,418.4,374.7
+validation,Dhaka,4,52,943.9,542.3,374.7
+validation,Khulna,1,52,105.5,25.9,123.5
+validation,Khulna,2,52,105.5,41.7,123.5
+validation,Khulna,3,52,105.5,55.2,123.5
+validation,Khulna,4,52,105.5,69.8,123.5
+validation,Mymensingh,1,52,82.8,20.8,28.4
+validation,Mymensingh,2,52,82.8,34.4,28.4
+validation,Mymensingh,3,52,82.8,45.2,28.4
+validation,Mymensingh,4,52,82.8,55.5,28.4
+validation,Rajshahi,1,52,112.6,27.7,62.5
+validation,Rajshahi,2,52,112.6,37.2,62.5
+validation,Rajshahi,3,52,112.6,52.9,62.5
+validation,Rajshahi,4,52,112.6,65.5,62.5
+validation,Rangpur,1,52,20.3,8.5,15.7
+validation,Rangpur,2,52,20.3,12.4,15.7
+validation,Rangpur,3,52,20.3,15.5,15.7
+validation,Rangpur,4,52,20.3,20.2,15.7
+validation,Sylhet,1,52,8.2,3.9,4.2
+validation,Sylhet,2,52,8.2,3.8,4.2
+validation,Sylhet,3,52,8.2,4.9,4.2
+validation,Sylhet,4,52,8.2,5.3,4.2
+validation,All divisions,1,416,247.1,46.3,118.9
+validation,All divisions,2,416,247.1,76.5,118.9
+validation,All divisions,3,416,247.1,105.7,118.9
+validation,All divisions,4,416,247.1,134.1,118.9
+test,Barishal,1,39,247.7,47.9,167.2
+test,Barishal,2,39,247.7,75.1,167.2
+test,Barishal,3,39,247.7,100.8,167.2
+test,Barishal,4,39,247.7,128.3,167.2
+test,Chattogram,1,39,272.8,54.8,133.8
+test,Chattogram,2,39,272.8,90.7,133.8
+test,Chattogram,3,39,272.8,132.1,133.8
+test,Chattogram,4,39,272.8,172.7,133.8
+test,Dhaka,1,39,743.1,131.2,361.3
+test,Dhaka,2,39,743.1,251.5,361.3
+test,Dhaka,3,39,743.1,386.1,361.3
+test,Dhaka,4,39,743.1,512.5,361.3
+test,Khulna,1,39,301.1,51.4,244.9
+test,Khulna,2,39,301.1,97.8,244.9
+test,Khulna,3,39,301.1,141.6,244.9
+test,Khulna,4,39,301.1,184.0,244.9
+test,Mymensingh,1,39,102.3,18.8,78.5
+test,Mymensingh,2,39,102.3,35.5,78.5
+test,Mymensingh,3,39,102.3,53.1,78.5
+test,Mymensingh,4,39,102.3,71.2,78.5
+test,Rajshahi,1,39,113.9,26.7,90.5
+test,Rajshahi,2,39,113.9,42.7,90.5
+test,Rajshahi,3,39,113.9,63.7,90.5
+test,Rajshahi,4,39,113.9,80.8,90.5
+test,Rangpur,1,39,55.5,18.0,48.4
+test,Rangpur,2,39,55.5,29.0,48.4
+test,Rangpur,3,39,55.5,33.6,48.4
+test,Rangpur,4,39,55.5,35.3,48.4
+test,Sylhet,1,39,8.6,3.8,5.8
+test,Sylhet,2,39,8.6,4.6,5.8
+test,Sylhet,3,39,8.6,5.7,5.8
+test,Sylhet,4,39,8.6,6.7,5.8
+test,All divisions,1,312,230.6,44.1,141.3
+test,All divisions,2,312,230.6,78.4,141.3
+test,All divisions,3,312,230.6,114.6,141.3
+test,All divisions,4,312,230.6,148.9,141.3

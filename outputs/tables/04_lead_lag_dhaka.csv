@@ -1,0 +1,8 @@
+division,best_shift_weeks,correlation_at_best,correlation_same_week
+Barishal,0,0.876,0.876
+Khulna,1,0.94,0.928
+Chattogram,0,0.931,0.931
+Rajshahi,1,0.933,0.921
+Mymensingh,1,0.94,0.938
+Rangpur,0,0.913,0.913
+Sylhet,1,0.869,0.862

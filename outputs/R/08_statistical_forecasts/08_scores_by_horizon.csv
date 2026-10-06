@@ -1,0 +1,11 @@
+"split","model","weeks_ahead_1","weeks_ahead_2","weeks_ahead_3","weeks_ahead_4","all","bias","better_than_last_value_pct"
+"validation","ARIMA with Fourier terms",56.2,90.8,121.4,153.4,105.5,14.4,-16.3
+"validation","ETS",50.2,81.1,114.8,150.1,99.1,35.9,-9.3
+"validation","Negative binomial",61.8,117.6,172.3,217.3,142.3,67.9,-57
+"validation","Last value",46.3,76.5,105.7,134.1,90.6,0.5,0
+"validation","Same week last year",118.9,118.9,118.9,118.9,118.9,-4.4,-31.2
+"test","ARIMA with Fourier terms",31.1,40.8,48.9,56.3,44.3,-11.3,54.1
+"test","ETS",34,49.8,64.3,85.5,58.4,-25.3,39.5
+"test","Negative binomial",38.1,56.2,68.8,81.2,61.1,10.3,36.7
+"test","Last value",44.1,78.4,114.6,148.9,96.5,-67.2,0
+"test","Same week last year",141.3,141.3,141.3,141.3,141.3,-84.6,-46.4

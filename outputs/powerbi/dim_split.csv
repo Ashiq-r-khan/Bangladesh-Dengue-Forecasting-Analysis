@@ -1,0 +1,5 @@
+"split","split_label","split_sort"
+"train","Training years 2023 to 2024",1
+"validation","Validation year 2025",2
+"test","Test year 2026",3
+"future","Next four weeks",4

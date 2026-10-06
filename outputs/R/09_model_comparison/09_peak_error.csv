@@ -1,0 +1,17 @@
+"model","horizon_weeks","median_weeks_late","mean_weeks_off","median_size_ratio"
+"XGBoost",1,1,1.25,0.95
+"XGBoost",4,1,3.88,0.81
+"Random forest",1,1,1,0.94
+"Random forest",4,0,4.38,0.98
+"ARIMA with Fourier terms",1,-0.5,4.75,0.77
+"ARIMA with Fourier terms",4,-10,9.75,1.27
+"ETS",1,1,3.12,1.01
+"ETS",4,3,6,1.31
+"Negative binomial",1,-0.5,4,0.78
+"Negative binomial",4,-9.5,9.38,1.34
+"Ensemble (median)",1,1,1,0.92
+"Ensemble (median)",4,-2,5.88,0.84
+"Last value",1,1,1,1
+"Last value",4,4,9,1
+"Same week last year",1,0,3.38,1.14
+"Same week last year",4,0,3.38,1.14

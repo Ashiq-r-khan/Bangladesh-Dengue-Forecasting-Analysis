@@ -1,0 +1,9 @@
+division,mean admitted,XGBoost,Random forest,Last value,Same week last year,"XGBoost better than last value, %","Random forest better than last value, %"
+Dhaka,743.1,179.9,216.2,320.3,361.3,43.8,32.5
+Khulna,301.1,87.2,111.9,118.7,244.9,26.6,5.7
+Chattogram,272.8,74.3,75.4,112.6,133.8,34.0,33.0
+Barishal,247.7,51.6,54.0,88.0,167.2,41.4,38.6
+Rajshahi,113.9,37.5,36.4,53.5,90.5,30.0,31.9
+Mymensingh,102.3,31.0,34.9,44.6,78.5,30.5,21.8
+Rangpur,55.5,27.3,28.2,29.0,48.4,6.0,2.6
+Sylhet,8.6,4.3,3.8,5.2,5.8,17.0,27.8

@@ -1,0 +1,4 @@
+"model","week of 27 Sept","week of 04 Oct","week of 11 Oct","week of 18 Oct"
+"ARIMA with Fourier terms",11693,12100,11881,11085
+"ETS",12311,13424,14499,15529
+"Negative binomial",11040,10536,10038,9161

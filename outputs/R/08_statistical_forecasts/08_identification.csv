@@ -1,0 +1,9 @@
+"division","kpss_level","kpss_differenced","kpss_critical_5pct","d","d_by_adf","acf_cut_off","pacf_cut_off"
+"Barishal",0.561,0.134,0.463,1,0,0,0
+"Chattogram",0.758,0.133,0.463,1,1,0,0
+"Dhaka",0.715,0.113,0.463,1,1,0,0
+"Khulna",0.43,0.134,0.463,0,0,6,1
+"Mymensingh",0.25,0.059,0.463,0,0,5,1
+"Rajshahi",0.686,0.145,0.463,1,1,1,1
+"Rangpur",0.765,0.078,0.463,1,0,1,2
+"Sylhet",0.709,0.073,0.463,1,1,1,1

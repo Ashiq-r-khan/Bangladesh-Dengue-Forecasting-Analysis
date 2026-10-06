@@ -1,0 +1,11 @@
+Chosen on 2025: Random forest: predicts the level, + weather, leaf 2, share 0.33 (MAE 52.3); XGBoost: predicts the change, + weather, depth 3, trees 100 (MAE 51.1)
+Best 2025 MAE, level against change: XGBoost: 57.4 against 51.1; Random forest: 52.3 against 63.4
+Best 2025 MAE by feature set: XGBoost: lags and season 54.3, + Dhaka 55.5, + weather 51.1, + Dhaka and weather 53.1; Random forest: lags and season 57.5, + Dhaka 59.1, + weather 52.3, + Dhaka and weather 54.5
+MAE validation, 1 to 4 weeks ahead: XGBoost: 36.9, 46.7, 59.3, 69.6; Random forest: 39.2, 51.4, 66.5, 72.5; Last value: 46.3, 76.5, 105.7, 134.1; Same week last year: 118.9, 118.9, 118.9, 118.9
+MAE test, 1 to 4 weeks ahead: XGBoost: 34.4, 50.3, 71.0, 90.9; Random forest: 41.8, 62.3, 80.0, 96.4; Last value: 44.1, 78.4, 114.6, 148.9; Same week last year: 141.3, 141.3, 141.3, 141.3
+Error against repeating the latest week, test year 2026, all horizons: XGBoost: +36% better (bias -52.9), Random forest: +27% better (bias -61.9)
+Divisions where XGBoost beats the last value in 2026: 8 of 8
+Share of actual values inside the 80% range, 1 to 4 weeks ahead: validation: 86%, 86%, 88%, 85%; test: 83%, 81%, 84%, 80%
+Share of SHAP contribution, 1 and 4 weeks ahead: week of the year: 35% and 41%, recent growth: 16% and 6%, temperature: 14% and 11%, dew point: 9% and 14%, admissions this week: 9% and 4%, same weeks last year: 8% and 9%, admissions 1 to 3 weeks ago: 6% and 10%, rainfall: 2% and 3%, humidity: 1% and 2%, division: 0% and 0%
+Forecast after 20 Sep 2026, all divisions: week of 27 Sep: 11,695, week of 04 Oct: 12,949, week of 11 Oct: 13,248, week of 18 Oct: 13,637
+Gain from the extra features, 2025 then 2026: XGBoost (+ weather): +5.9% then +0.8%; Random forest (+ weather): +4.6% then +0.8%

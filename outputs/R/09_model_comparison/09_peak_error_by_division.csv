@@ -1,0 +1,257 @@
+"model","horizon_weeks","division","weeks_late","size_ratio"
+"XGBoost",1,"Barishal",1,1.07
+"XGBoost",1,"Chattogram",1,0.94
+"XGBoost",1,"Dhaka",1,0.97
+"XGBoost",1,"Khulna",1,0.96
+"XGBoost",1,"Mymensingh",1,0.95
+"XGBoost",1,"Rajshahi",1,0.91
+"XGBoost",1,"Rangpur",1,0.95
+"XGBoost",1,"Sylhet",-3,0.89
+"XGBoost",2,"Barishal",2,1.07
+"XGBoost",2,"Chattogram",-1,0.82
+"XGBoost",2,"Dhaka",1,0.93
+"XGBoost",2,"Khulna",-1,0.94
+"XGBoost",2,"Mymensingh",2,0.9
+"XGBoost",2,"Rajshahi",-17,0.81
+"XGBoost",2,"Rangpur",2,0.88
+"XGBoost",2,"Sylhet",-2,0.84
+"XGBoost",3,"Barishal",3,1.22
+"XGBoost",3,"Chattogram",-6,0.93
+"XGBoost",3,"Dhaka",1,0.92
+"XGBoost",3,"Khulna",0,0.89
+"XGBoost",3,"Mymensingh",3,0.7
+"XGBoost",3,"Rajshahi",-14,0.79
+"XGBoost",3,"Rangpur",0,0.7
+"XGBoost",3,"Sylhet",-1,0.84
+"XGBoost",4,"Barishal",4,1.25
+"XGBoost",4,"Chattogram",-5,0.92
+"XGBoost",4,"Dhaka",1,0.82
+"XGBoost",4,"Khulna",1,0.91
+"XGBoost",4,"Mymensingh",4,0.62
+"XGBoost",4,"Rajshahi",-15,0.79
+"XGBoost",4,"Rangpur",1,0.67
+"XGBoost",4,"Sylhet",0,0.69
+"Random forest",1,"Barishal",1,1.12
+"Random forest",1,"Chattogram",1,0.88
+"Random forest",1,"Dhaka",1,0.96
+"Random forest",1,"Khulna",1,1.04
+"Random forest",1,"Mymensingh",1,0.91
+"Random forest",1,"Rajshahi",1,1.01
+"Random forest",1,"Rangpur",1,0.93
+"Random forest",1,"Sylhet",-1,0.84
+"Random forest",2,"Barishal",2,1.2
+"Random forest",2,"Chattogram",-5,0.81
+"Random forest",2,"Dhaka",1,0.86
+"Random forest",2,"Khulna",2,1.03
+"Random forest",2,"Mymensingh",2,0.84
+"Random forest",2,"Rajshahi",-15,0.91
+"Random forest",2,"Rangpur",-1,0.88
+"Random forest",2,"Sylhet",0,0.79
+"Random forest",3,"Barishal",3,1.29
+"Random forest",3,"Chattogram",-4,0.9
+"Random forest",3,"Dhaka",-3,0.89
+"Random forest",3,"Khulna",0,1.09
+"Random forest",3,"Mymensingh",3,0.66
+"Random forest",3,"Rajshahi",-13,0.92
+"Random forest",3,"Rangpur",0,0.94
+"Random forest",3,"Sylhet",-11,0.76
+"Random forest",4,"Barishal",3,1.46
+"Random forest",4,"Chattogram",-3,0.98
+"Random forest",4,"Dhaka",-1,0.97
+"Random forest",4,"Khulna",1,1.24
+"Random forest",4,"Mymensingh",2,0.62
+"Random forest",4,"Rajshahi",-14,0.97
+"Random forest",4,"Rangpur",1,1
+"Random forest",4,"Sylhet",-10,0.83
+"ARIMA with Fourier terms",1,"Barishal",1,1.42
+"ARIMA with Fourier terms",1,"Chattogram",-17,0.73
+"ARIMA with Fourier terms",1,"Dhaka",0,0.98
+"ARIMA with Fourier terms",1,"Khulna",-2,0.8
+"ARIMA with Fourier terms",1,"Mymensingh",1,0.6
+"ARIMA with Fourier terms",1,"Rajshahi",-15,1
+"ARIMA with Fourier terms",1,"Rangpur",1,0.65
+"ARIMA with Fourier terms",1,"Sylhet",-1,0.75
+"ARIMA with Fourier terms",2,"Barishal",2,1.89
+"ARIMA with Fourier terms",2,"Chattogram",-16,0.96
+"ARIMA with Fourier terms",2,"Dhaka",1,0.81
+"ARIMA with Fourier terms",2,"Khulna",-10,0.93
+"ARIMA with Fourier terms",2,"Mymensingh",-2,0.43
+"ARIMA with Fourier terms",2,"Rajshahi",-14,1.43
+"ARIMA with Fourier terms",2,"Rangpur",-12,0.48
+"ARIMA with Fourier terms",2,"Sylhet",0,0.62
+"ARIMA with Fourier terms",3,"Barishal",3,2.41
+"ARIMA with Fourier terms",3,"Chattogram",-14,1.08
+"ARIMA with Fourier terms",3,"Dhaka",-4,0.62
+"ARIMA with Fourier terms",3,"Khulna",-9,1.26
+"ARIMA with Fourier terms",3,"Mymensingh",-6,0.41
+"ARIMA with Fourier terms",3,"Rajshahi",-14,2.12
+"ARIMA with Fourier terms",3,"Rangpur",-11,0.74
+"ARIMA with Fourier terms",3,"Sylhet",-11,0.65
+"ARIMA with Fourier terms",4,"Barishal",4,3.11
+"ARIMA with Fourier terms",4,"Chattogram",-14,1.49
+"ARIMA with Fourier terms",4,"Dhaka",-13,0.63
+"ARIMA with Fourier terms",4,"Khulna",-9,1.66
+"ARIMA with Fourier terms",4,"Mymensingh",-5,0.47
+"ARIMA with Fourier terms",4,"Rajshahi",-13,3.11
+"ARIMA with Fourier terms",4,"Rangpur",-10,1.05
+"ARIMA with Fourier terms",4,"Sylhet",-10,0.75
+"ETS",1,"Barishal",1,1.15
+"ETS",1,"Chattogram",1,0.95
+"ETS",1,"Dhaka",1,1.09
+"ETS",1,"Khulna",1,1.02
+"ETS",1,"Mymensingh",1,1
+"ETS",1,"Rajshahi",-18,1.16
+"ETS",1,"Rangpur",1,0.96
+"ETS",1,"Sylhet",-1,0.93
+"ETS",2,"Barishal",2,1.29
+"ETS",2,"Chattogram",2,0.99
+"ETS",2,"Dhaka",2,1.18
+"ETS",2,"Khulna",2,1.09
+"ETS",2,"Mymensingh",2,1.1
+"ETS",2,"Rajshahi",-17,2.13
+"ETS",2,"Rangpur",2,0.96
+"ETS",2,"Sylhet",0,0.93
+"ETS",3,"Barishal",3,1.43
+"ETS",3,"Chattogram",3,1.03
+"ETS",3,"Dhaka",3,1.27
+"ETS",3,"Khulna",3,1.15
+"ETS",3,"Mymensingh",3,1.19
+"ETS",3,"Rajshahi",-16,3.59
+"ETS",3,"Rangpur",3,0.96
+"ETS",3,"Sylhet",1,0.93
+"ETS",4,"Barishal",2,1.58
+"ETS",4,"Chattogram",4,1.07
+"ETS",4,"Dhaka",4,1.35
+"ETS",4,"Khulna",-13,1.48
+"ETS",4,"Mymensingh",4,1.27
+"ETS",4,"Rajshahi",-15,5.63
+"ETS",4,"Rangpur",4,0.96
+"ETS",4,"Sylhet",2,0.93
+"Negative binomial",1,"Barishal",1,1.27
+"Negative binomial",1,"Chattogram",-8,0.89
+"Negative binomial",1,"Dhaka",1,0.83
+"Negative binomial",1,"Khulna",-2,0.85
+"Negative binomial",1,"Mymensingh",1,0.63
+"Negative binomial",1,"Rajshahi",-15,0.74
+"Negative binomial",1,"Rangpur",1,0.71
+"Negative binomial",1,"Sylhet",-3,0.59
+"Negative binomial",2,"Barishal",2,1.65
+"Negative binomial",2,"Chattogram",-7,1.09
+"Negative binomial",2,"Dhaka",-5,0.76
+"Negative binomial",2,"Khulna",-11,0.94
+"Negative binomial",2,"Mymensingh",2,0.41
+"Negative binomial",2,"Rajshahi",-14,0.95
+"Negative binomial",2,"Rangpur",-1,0.53
+"Negative binomial",2,"Sylhet",-12,0.62
+"Negative binomial",3,"Barishal",4,2.19
+"Negative binomial",3,"Chattogram",-12,1.4
+"Negative binomial",3,"Dhaka",-10,0.91
+"Negative binomial",3,"Khulna",-10,1.27
+"Negative binomial",3,"Mymensingh",-10,0.36
+"Negative binomial",3,"Rajshahi",-13,1.27
+"Negative binomial",3,"Rangpur",-11,0.62
+"Negative binomial",3,"Sylhet",-11,0.74
+"Negative binomial",4,"Barishal",5,2.65
+"Negative binomial",4,"Chattogram",-11,1.76
+"Negative binomial",4,"Dhaka",-9,1.16
+"Negative binomial",4,"Khulna",-9,1.56
+"Negative binomial",4,"Mymensingh",-9,0.47
+"Negative binomial",4,"Rajshahi",-12,1.52
+"Negative binomial",4,"Rangpur",-10,0.82
+"Negative binomial",4,"Sylhet",-10,0.9
+"Ensemble (median)",1,"Barishal",1,1.15
+"Ensemble (median)",1,"Chattogram",1,0.88
+"Ensemble (median)",1,"Dhaka",1,0.96
+"Ensemble (median)",1,"Khulna",1,0.96
+"Ensemble (median)",1,"Mymensingh",1,0.91
+"Ensemble (median)",1,"Rajshahi",1,0.91
+"Ensemble (median)",1,"Rangpur",1,0.93
+"Ensemble (median)",1,"Sylhet",-1,0.84
+"Ensemble (median)",2,"Barishal",2,1.29
+"Ensemble (median)",2,"Chattogram",-1,0.78
+"Ensemble (median)",2,"Dhaka",1,0.86
+"Ensemble (median)",2,"Khulna",-1,0.94
+"Ensemble (median)",2,"Mymensingh",2,0.84
+"Ensemble (median)",2,"Rajshahi",-15,0.92
+"Ensemble (median)",2,"Rangpur",2,0.87
+"Ensemble (median)",2,"Sylhet",0,0.78
+"Ensemble (median)",3,"Barishal",3,1.43
+"Ensemble (median)",3,"Chattogram",-6,0.79
+"Ensemble (median)",3,"Dhaka",0,0.82
+"Ensemble (median)",3,"Khulna",-14,0.99
+"Ensemble (median)",3,"Mymensingh",3,0.66
+"Ensemble (median)",3,"Rajshahi",-14,1.23
+"Ensemble (median)",3,"Rangpur",3,0.7
+"Ensemble (median)",3,"Sylhet",-1,0.72
+"Ensemble (median)",4,"Barishal",2,1.58
+"Ensemble (median)",4,"Chattogram",-5,0.86
+"Ensemble (median)",4,"Dhaka",1,0.82
+"Ensemble (median)",4,"Khulna",-13,1.32
+"Ensemble (median)",4,"Mymensingh",2,0.59
+"Ensemble (median)",4,"Rajshahi",-13,1.45
+"Ensemble (median)",4,"Rangpur",1,0.67
+"Ensemble (median)",4,"Sylhet",-10,0.75
+"Last value",1,"Barishal",1,1
+"Last value",1,"Chattogram",1,1
+"Last value",1,"Dhaka",1,1
+"Last value",1,"Khulna",1,1
+"Last value",1,"Mymensingh",1,1
+"Last value",1,"Rajshahi",1,1
+"Last value",1,"Rangpur",1,1
+"Last value",1,"Sylhet",1,1
+"Last value",2,"Barishal",2,1
+"Last value",2,"Chattogram",2,1
+"Last value",2,"Dhaka",2,1
+"Last value",2,"Khulna",2,1
+"Last value",2,"Mymensingh",2,1
+"Last value",2,"Rajshahi",2,1
+"Last value",2,"Rangpur",2,1
+"Last value",2,"Sylhet",2,1
+"Last value",3,"Barishal",3,1
+"Last value",3,"Chattogram",3,1
+"Last value",3,"Dhaka",3,1
+"Last value",3,"Khulna",3,1
+"Last value",3,"Mymensingh",3,1
+"Last value",3,"Rajshahi",3,1
+"Last value",3,"Rangpur",3,1
+"Last value",3,"Sylhet",3,1
+"Last value",4,"Barishal",4,1
+"Last value",4,"Chattogram",4,1
+"Last value",4,"Dhaka",4,1
+"Last value",4,"Khulna",-44,1.22
+"Last value",4,"Mymensingh",4,1
+"Last value",4,"Rajshahi",4,1
+"Last value",4,"Rangpur",4,1
+"Last value",4,"Sylhet",4,1
+"Same week last year",1,"Barishal",18,0.72
+"Same week last year",1,"Chattogram",-1,1.16
+"Same week last year",1,"Dhaka",0,1.17
+"Same week last year",1,"Khulna",0,2.25
+"Same week last year",1,"Mymensingh",1,0.57
+"Same week last year",1,"Rajshahi",1,1.12
+"Same week last year",1,"Rangpur",-5,1.26
+"Same week last year",1,"Sylhet",-1,0.97
+"Same week last year",2,"Barishal",18,0.72
+"Same week last year",2,"Chattogram",-1,1.16
+"Same week last year",2,"Dhaka",0,1.17
+"Same week last year",2,"Khulna",0,2.25
+"Same week last year",2,"Mymensingh",1,0.57
+"Same week last year",2,"Rajshahi",1,1.12
+"Same week last year",2,"Rangpur",-5,1.26
+"Same week last year",2,"Sylhet",-1,0.97
+"Same week last year",3,"Barishal",18,0.72
+"Same week last year",3,"Chattogram",-1,1.16
+"Same week last year",3,"Dhaka",0,1.17
+"Same week last year",3,"Khulna",0,2.25
+"Same week last year",3,"Mymensingh",1,0.57
+"Same week last year",3,"Rajshahi",1,1.12
+"Same week last year",3,"Rangpur",-5,1.26
+"Same week last year",3,"Sylhet",-1,0.97
+"Same week last year",4,"Barishal",18,0.72
+"Same week last year",4,"Chattogram",-1,1.16
+"Same week last year",4,"Dhaka",0,1.17
+"Same week last year",4,"Khulna",0,2.25
+"Same week last year",4,"Mymensingh",1,0.57
+"Same week last year",4,"Rajshahi",1,1.12
+"Same week last year",4,"Rangpur",-5,1.26
+"Same week last year",4,"Sylhet",-1,0.97

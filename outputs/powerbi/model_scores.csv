@@ -1,0 +1,65 @@
+"split","model","horizon_weeks","mae","bias","inside_80_pct","wis","better_than_last_value_pct"
+"validation","XGBoost",1,36.9,-7.8,86.5,27,20.2
+"validation","XGBoost",2,46.7,-11.9,86.8,36.5,38.9
+"validation","XGBoost",3,59.3,-16.3,88.5,51.3,43.9
+"validation","XGBoost",4,69.6,-21.3,85.8,57.1,48.1
+"validation","Random forest",1,39.2,-7.6,,,15.3
+"validation","Random forest",2,51.4,-8.5,,,32.8
+"validation","Random forest",3,66.5,-10,,,37.1
+"validation","Random forest",4,72.5,-13.8,,,45.9
+"validation","ARIMA with Fourier terms",1,56.2,0.1,88.5,39.2,-21.4
+"validation","ARIMA with Fourier terms",2,90.8,6.6,85.3,59.8,-18.6
+"validation","ARIMA with Fourier terms",3,121.4,16.1,84.6,79.7,-14.9
+"validation","ARIMA with Fourier terms",4,153.4,34.9,84.1,102.8,-14.4
+"validation","ETS",1,50.2,13.2,88.9,40.6,-8.5
+"validation","ETS",2,81.1,26.9,86.3,63.6,-6
+"validation","ETS",3,114.8,42.5,86.5,91.1,-8.7
+"validation","ETS",4,150.1,60.9,85.8,125.1,-11.9
+"validation","Negative binomial",1,61.8,19.8,91.6,48.1,-33.5
+"validation","Negative binomial",2,117.6,45.3,92.1,83.1,-53.8
+"validation","Negative binomial",3,172.3,83.4,89.4,115.9,-63.1
+"validation","Negative binomial",4,217.3,122.9,88.2,144.3,-62.1
+"validation","Ensemble (median)",1,39.7,-3.3,90.1,33.8,14.2
+"validation","Ensemble (median)",2,54.5,-5.3,89.4,47,28.8
+"validation","Ensemble (median)",3,67.9,-4,91.3,60.5,35.7
+"validation","Ensemble (median)",4,80.6,-2.2,90.9,72.1,39.9
+"validation","Last value",1,46.3,0,,,0
+"validation","Last value",2,76.5,0,,,0
+"validation","Last value",3,105.7,0.2,,,0
+"validation","Last value",4,134.1,1.7,,,0
+"validation","Same week last year",1,118.9,-4.4,,,-156.9
+"validation","Same week last year",2,118.9,-4.4,,,-55.5
+"validation","Same week last year",3,118.9,-4.4,,,-12.6
+"validation","Same week last year",4,118.9,-4.4,,,11.3
+"test","XGBoost",1,34.4,-23.1,82.7,25.3,22
+"test","XGBoost",2,50.3,-41.1,82.1,34,35.8
+"test","XGBoost",3,71,-63.4,84.3,43.2,38.1
+"test","XGBoost",4,90.9,-83.9,80.8,54.2,39
+"test","Random forest",1,41.8,-32.4,,,5.1
+"test","Random forest",2,62.3,-53.8,,,20.5
+"test","Random forest",3,80,-73.2,,,30.2
+"test","Random forest",4,96.4,-88,,,35.3
+"test","ARIMA with Fourier terms",1,31.1,-6.7,83.3,30.1,29.5
+"test","ARIMA with Fourier terms",2,40.8,-10.6,82.7,38.7,48
+"test","ARIMA with Fourier terms",3,48.9,-13.4,84.6,45.2,57.3
+"test","ARIMA with Fourier terms",4,56.3,-14.3,85.6,52.2,62.2
+"test","ETS",1,34,-11.6,83.3,32.6,22.9
+"test","ETS",2,49.8,-20.7,82.1,44.9,36.5
+"test","ETS",3,64.3,-31.2,84.3,57.8,43.9
+"test","ETS",4,85.5,-37.9,81.7,75.2,42.6
+"test","Negative binomial",1,38.1,-3.8,88.1,36,13.5
+"test","Negative binomial",2,56.2,4.6,89.7,52.3,28.3
+"test","Negative binomial",3,68.8,16.1,89.1,63.2,40
+"test","Negative binomial",4,81.2,24.2,87.5,72.8,45.5
+"test","Ensemble (median)",1,31.5,-16.3,83.7,29.5,28.4
+"test","Ensemble (median)",2,44.3,-28.6,85.9,39.3,43.5
+"test","Ensemble (median)",3,54.4,-40.6,87.5,46.9,52.6
+"test","Ensemble (median)",4,66.9,-51.9,86.5,56.3,55.1
+"test","Last value",1,44.1,-33,,,0
+"test","Last value",2,78.4,-60.6,,,0
+"test","Last value",3,114.6,-81.3,,,0
+"test","Last value",4,148.9,-93.8,,,0
+"test","Same week last year",1,141.3,-84.6,,,-220.6
+"test","Same week last year",2,141.3,-84.6,,,-80.3
+"test","Same week last year",3,141.3,-84.6,,,-23.3
+"test","Same week last year",4,141.3,-84.6,,,5.1

@@ -1,0 +1,9 @@
+split,horizon_weeks,"inside, %","above, %","below, %",median width
+validation,1,85.8,7.9,6.2,50.5
+validation,2,86.3,7.5,6.2,71.0
+validation,3,88.2,5.8,6.0,83.4
+validation,4,85.3,7.5,7.2,101.3
+test,1,82.7,9.6,7.7,34.6
+test,2,81.4,10.9,7.7,42.1
+test,3,84.0,9.6,6.4,53.8
+test,4,80.4,10.6,9.0,63.0

@@ -1,0 +1,257 @@
+"model","division","origin_week","target_week","horizon_weeks","forecast","lower_80","upper_80"
+"XGBoost","Barishal",2026-09-20,2026-09-27,1,1220,851,1719
+"XGBoost","Barishal",2026-09-20,2026-10-04,2,1326,834,2032
+"XGBoost","Barishal",2026-09-20,2026-10-11,3,1361,787,2155
+"XGBoost","Barishal",2026-09-20,2026-10-18,4,1362,706,2480
+"XGBoost","Chattogram",2026-09-20,2026-09-27,1,1919,1335,2743
+"XGBoost","Chattogram",2026-09-20,2026-10-04,2,2106,1301,3206
+"XGBoost","Chattogram",2026-09-20,2026-10-11,3,2165,1270,3493
+"XGBoost","Chattogram",2026-09-20,2026-10-18,4,2198,1105,3917
+"XGBoost","Dhaka",2026-09-20,2026-09-27,1,4724,3312,6749
+"XGBoost","Dhaka",2026-09-20,2026-10-04,2,5234,3246,8239
+"XGBoost","Dhaka",2026-09-20,2026-10-11,3,5367,3104,8865
+"XGBoost","Dhaka",2026-09-20,2026-10-18,4,5675,2774,9875
+"XGBoost","Khulna",2026-09-20,2026-09-27,1,1867,1333,2732
+"XGBoost","Khulna",2026-09-20,2026-10-04,2,2087,1273,3208
+"XGBoost","Khulna",2026-09-20,2026-10-11,3,2097,1154,3527
+"XGBoost","Khulna",2026-09-20,2026-10-18,4,2171,1081,3954
+"XGBoost","Mymensingh",2026-09-20,2026-09-27,1,620,441,910
+"XGBoost","Mymensingh",2026-09-20,2026-10-04,2,692,420,1078
+"XGBoost","Mymensingh",2026-09-20,2026-10-11,3,705,383,1187
+"XGBoost","Mymensingh",2026-09-20,2026-10-18,4,716,361,1311
+"XGBoost","Rajshahi",2026-09-20,2026-09-27,1,861,574,1201
+"XGBoost","Rajshahi",2026-09-20,2026-10-04,2,963,552,1482
+"XGBoost","Rajshahi",2026-09-20,2026-10-11,3,993,508,1538
+"XGBoost","Rajshahi",2026-09-20,2026-10-18,4,983,471,1816
+"XGBoost","Rangpur",2026-09-20,2026-09-27,1,431,293,645
+"XGBoost","Rangpur",2026-09-20,2026-10-04,2,481,267,792
+"XGBoost","Rangpur",2026-09-20,2026-10-11,3,497,248,814
+"XGBoost","Rangpur",2026-09-20,2026-10-18,4,472,216,869
+"XGBoost","Sylhet",2026-09-20,2026-09-27,1,54,34,99
+"XGBoost","Sylhet",2026-09-20,2026-10-04,2,60,33,124
+"XGBoost","Sylhet",2026-09-20,2026-10-11,3,62,28,126
+"XGBoost","Sylhet",2026-09-20,2026-10-18,4,61,26,127
+"Random forest","Barishal",2026-09-20,2026-09-27,1,1248,,
+"Random forest","Barishal",2026-09-20,2026-10-04,2,1378,,
+"Random forest","Barishal",2026-09-20,2026-10-11,3,1355,,
+"Random forest","Barishal",2026-09-20,2026-10-18,4,1197,,
+"Random forest","Chattogram",2026-09-20,2026-09-27,1,1797,,
+"Random forest","Chattogram",2026-09-20,2026-10-04,2,1914,,
+"Random forest","Chattogram",2026-09-20,2026-10-11,3,2083,,
+"Random forest","Chattogram",2026-09-20,2026-10-18,4,1535,,
+"Random forest","Dhaka",2026-09-20,2026-09-27,1,4641,,
+"Random forest","Dhaka",2026-09-20,2026-10-04,2,4551,,
+"Random forest","Dhaka",2026-09-20,2026-10-11,3,3679,,
+"Random forest","Dhaka",2026-09-20,2026-10-18,4,3563,,
+"Random forest","Khulna",2026-09-20,2026-09-27,1,2024,,
+"Random forest","Khulna",2026-09-20,2026-10-04,2,2056,,
+"Random forest","Khulna",2026-09-20,2026-10-11,3,2305,,
+"Random forest","Khulna",2026-09-20,2026-10-18,4,2052,,
+"Random forest","Mymensingh",2026-09-20,2026-09-27,1,653,,
+"Random forest","Mymensingh",2026-09-20,2026-10-04,2,658,,
+"Random forest","Mymensingh",2026-09-20,2026-10-11,3,718,,
+"Random forest","Mymensingh",2026-09-20,2026-10-18,4,690,,
+"Random forest","Rajshahi",2026-09-20,2026-09-27,1,853,,
+"Random forest","Rajshahi",2026-09-20,2026-10-04,2,982,,
+"Random forest","Rajshahi",2026-09-20,2026-10-11,3,1052,,
+"Random forest","Rajshahi",2026-09-20,2026-10-18,4,1053,,
+"Random forest","Rangpur",2026-09-20,2026-09-27,1,419,,
+"Random forest","Rangpur",2026-09-20,2026-10-04,2,443,,
+"Random forest","Rangpur",2026-09-20,2026-10-11,3,435,,
+"Random forest","Rangpur",2026-09-20,2026-10-18,4,386,,
+"Random forest","Sylhet",2026-09-20,2026-09-27,1,59,,
+"Random forest","Sylhet",2026-09-20,2026-10-04,2,56,,
+"Random forest","Sylhet",2026-09-20,2026-10-11,3,55,,
+"Random forest","Sylhet",2026-09-20,2026-10-18,4,60,,
+"ARIMA with Fourier terms","Barishal",2026-09-20,2026-09-27,1,1173,634,2167
+"ARIMA with Fourier terms","Barishal",2026-09-20,2026-10-04,2,1192,542,2620
+"ARIMA with Fourier terms","Barishal",2026-09-20,2026-10-11,3,1148,483,2728
+"ARIMA with Fourier terms","Barishal",2026-09-20,2026-10-18,4,1056,404,2762
+"ARIMA with Fourier terms","Chattogram",2026-09-20,2026-09-27,1,1693,960,2987
+"ARIMA with Fourier terms","Chattogram",2026-09-20,2026-10-04,2,1611,806,3220
+"ARIMA with Fourier terms","Chattogram",2026-09-20,2026-10-11,3,1460,681,3131
+"ARIMA with Fourier terms","Chattogram",2026-09-20,2026-10-18,4,1449,650,3232
+"ARIMA with Fourier terms","Dhaka",2026-09-20,2026-09-27,1,4981,3381,7338
+"ARIMA with Fourier terms","Dhaka",2026-09-20,2026-10-04,2,5491,3288,9170
+"ARIMA with Fourier terms","Dhaka",2026-09-20,2026-10-11,3,5693,3108,10430
+"ARIMA with Fourier terms","Dhaka",2026-09-20,2026-10-18,4,5375,2662,10849
+"ARIMA with Fourier terms","Khulna",2026-09-20,2026-09-27,1,1837,877,3845
+"ARIMA with Fourier terms","Khulna",2026-09-20,2026-10-04,2,1758,724,4272
+"ARIMA with Fourier terms","Khulna",2026-09-20,2026-10-11,3,1611,581,4459
+"ARIMA with Fourier terms","Khulna",2026-09-20,2026-10-18,4,1403,461,4265
+"ARIMA with Fourier terms","Mymensingh",2026-09-20,2026-09-27,1,598,281,1274
+"ARIMA with Fourier terms","Mymensingh",2026-09-20,2026-10-04,2,574,240,1375
+"ARIMA with Fourier terms","Mymensingh",2026-09-20,2026-10-11,3,527,199,1394
+"ARIMA with Fourier terms","Mymensingh",2026-09-20,2026-10-18,4,461,163,1298
+"ARIMA with Fourier terms","Rajshahi",2026-09-20,2026-09-27,1,882,383,2033
+"ARIMA with Fourier terms","Rajshahi",2026-09-20,2026-10-04,2,918,342,2460
+"ARIMA with Fourier terms","Rajshahi",2026-09-20,2026-10-11,3,917,283,2970
+"ARIMA with Fourier terms","Rajshahi",2026-09-20,2026-10-18,4,868,232,3242
+"ARIMA with Fourier terms","Rangpur",2026-09-20,2026-09-27,1,471,183,1207
+"ARIMA with Fourier terms","Rangpur",2026-09-20,2026-10-04,2,493,155,1566
+"ARIMA with Fourier terms","Rangpur",2026-09-20,2026-10-11,3,461,127,1662
+"ARIMA with Fourier terms","Rangpur",2026-09-20,2026-10-18,4,409,97,1719
+"ARIMA with Fourier terms","Sylhet",2026-09-20,2026-09-27,1,57,26,126
+"ARIMA with Fourier terms","Sylhet",2026-09-20,2026-10-04,2,62,24,157
+"ARIMA with Fourier terms","Sylhet",2026-09-20,2026-10-11,3,64,22,184
+"ARIMA with Fourier terms","Sylhet",2026-09-20,2026-10-18,4,64,19,205
+"ETS","Barishal",2026-09-20,2026-09-27,1,1263,646,2470
+"ETS","Barishal",2026-09-20,2026-10-04,2,1350,556,3272
+"ETS","Barishal",2026-09-20,2026-10-11,3,1430,475,4307
+"ETS","Barishal",2026-09-20,2026-10-18,4,1505,402,5631
+"ETS","Chattogram",2026-09-20,2026-09-27,1,1893,1001,3581
+"ETS","Chattogram",2026-09-20,2026-10-04,2,2140,969,4721
+"ETS","Chattogram",2026-09-20,2026-10-11,3,2388,910,6262
+"ETS","Chattogram",2026-09-20,2026-10-18,4,2636,836,8308
+"ETS","Dhaka",2026-09-20,2026-09-27,1,5084,3266,7913
+"ETS","Dhaka",2026-09-20,2026-10-04,2,5585,2979,10471
+"ETS","Dhaka",2026-09-20,2026-10-11,3,6076,2650,13934
+"ETS","Dhaka",2026-09-20,2026-10-18,4,6553,2314,18551
+"ETS","Khulna",2026-09-20,2026-09-27,1,2066,926,4607
+"ETS","Khulna",2026-09-20,2026-10-04,2,2236,788,6341
+"ETS","Khulna",2026-09-20,2026-10-11,3,2398,657,8743
+"ETS","Khulna",2026-09-20,2026-10-18,4,2549,540,12021
+"ETS","Mymensingh",2026-09-20,2026-09-27,1,656,287,1500
+"ETS","Mymensingh",2026-09-20,2026-10-04,2,692,245,1950
+"ETS","Mymensingh",2026-09-20,2026-10-11,3,723,203,2566
+"ETS","Mymensingh",2026-09-20,2026-10-18,4,750,166,3381
+"ETS","Rajshahi",2026-09-20,2026-09-27,1,898,376,2142
+"ETS","Rajshahi",2026-09-20,2026-10-04,2,970,337,2787
+"ETS","Rajshahi",2026-09-20,2026-10-11,3,1032,279,3811
+"ETS","Rajshahi",2026-09-20,2026-10-18,4,1084,220,5321
+"ETS","Rangpur",2026-09-20,2026-09-27,1,401,145,1103
+"ETS","Rangpur",2026-09-20,2026-10-04,2,401,105,1522
+"ETS","Rangpur",2026-09-20,2026-10-11,3,401,81,1970
+"ETS","Rangpur",2026-09-20,2026-10-18,4,401,65,2460
+"ETS","Sylhet",2026-09-20,2026-09-27,1,50,22,114
+"ETS","Sylhet",2026-09-20,2026-10-04,2,50,17,140
+"ETS","Sylhet",2026-09-20,2026-10-11,3,50,14,167
+"ETS","Sylhet",2026-09-20,2026-10-18,4,50,12,194
+"Negative binomial","Barishal",2026-09-20,2026-09-27,1,1340,606,2516
+"Negative binomial","Barishal",2026-09-20,2026-10-04,2,1418,441,3319
+"Negative binomial","Barishal",2026-09-20,2026-10-11,3,1416,366,3656
+"Negative binomial","Barishal",2026-09-20,2026-10-18,4,1371,307,3802
+"Negative binomial","Chattogram",2026-09-20,2026-09-27,1,1819,823,3415
+"Negative binomial","Chattogram",2026-09-20,2026-10-04,2,1747,543,4088
+"Negative binomial","Chattogram",2026-09-20,2026-10-11,3,1707,441,4407
+"Negative binomial","Chattogram",2026-09-20,2026-10-18,4,1576,353,4370
+"Negative binomial","Dhaka",2026-09-20,2026-09-27,1,4691,2124,8804
+"Negative binomial","Dhaka",2026-09-20,2026-10-04,2,4570,1423,10692
+"Negative binomial","Dhaka",2026-09-20,2026-10-11,3,4406,1139,11372
+"Negative binomial","Dhaka",2026-09-20,2026-10-18,4,4075,913,11299
+"Negative binomial","Khulna",2026-09-20,2026-09-27,1,1590,719,2985
+"Negative binomial","Khulna",2026-09-20,2026-10-04,2,1367,425,3199
+"Negative binomial","Khulna",2026-09-20,2026-10-11,3,1211,313,3127
+"Negative binomial","Khulna",2026-09-20,2026-10-18,4,1015,227,2817
+"Negative binomial","Mymensingh",2026-09-20,2026-09-27,1,516,233,971
+"Negative binomial","Mymensingh",2026-09-20,2026-10-04,2,465,144,1090
+"Negative binomial","Mymensingh",2026-09-20,2026-10-11,3,430,111,1112
+"Negative binomial","Mymensingh",2026-09-20,2026-10-18,4,373,83,1036
+"Negative binomial","Rajshahi",2026-09-20,2026-09-27,1,696,314,1307
+"Negative binomial","Rajshahi",2026-09-20,2026-10-04,2,614,191,1439
+"Negative binomial","Rajshahi",2026-09-20,2026-10-11,3,563,145,1454
+"Negative binomial","Rajshahi",2026-09-20,2026-10-18,4,496,111,1377
+"Negative binomial","Rangpur",2026-09-20,2026-09-27,1,343,155,646
+"Negative binomial","Rangpur",2026-09-20,2026-10-04,2,311,96,728
+"Negative binomial","Rangpur",2026-09-20,2026-10-11,3,263,67,679
+"Negative binomial","Rangpur",2026-09-20,2026-10-18,4,216,48,599
+"Negative binomial","Sylhet",2026-09-20,2026-09-27,1,45,20,86
+"Negative binomial","Sylhet",2026-09-20,2026-10-04,2,44,13,103
+"Negative binomial","Sylhet",2026-09-20,2026-10-11,3,42,10,110
+"Negative binomial","Sylhet",2026-09-20,2026-10-18,4,39,8,109
+"Ensemble (median)","Barishal",2026-09-20,2026-09-27,1,1248,640,2319
+"Ensemble (median)","Barishal",2026-09-20,2026-10-04,2,1350,549,2946
+"Ensemble (median)","Barishal",2026-09-20,2026-10-11,3,1361,479,3192
+"Ensemble (median)","Barishal",2026-09-20,2026-10-18,4,1362,403,3282
+"Ensemble (median)","Chattogram",2026-09-20,2026-09-27,1,1819,980,3201
+"Ensemble (median)","Chattogram",2026-09-20,2026-10-04,2,1914,888,3654
+"Ensemble (median)","Chattogram",2026-09-20,2026-10-11,3,2083,796,3950
+"Ensemble (median)","Chattogram",2026-09-20,2026-10-18,4,1576,743,4144
+"Ensemble (median)","Dhaka",2026-09-20,2026-09-27,1,4724,3289,7625
+"Ensemble (median)","Dhaka",2026-09-20,2026-10-04,2,5234,3113,9820
+"Ensemble (median)","Dhaka",2026-09-20,2026-10-11,3,5367,2877,10901
+"Ensemble (median)","Dhaka",2026-09-20,2026-10-18,4,5375,2488,11074
+"Ensemble (median)","Khulna",2026-09-20,2026-09-27,1,1867,902,3415
+"Ensemble (median)","Khulna",2026-09-20,2026-10-04,2,2056,756,3740
+"Ensemble (median)","Khulna",2026-09-20,2026-10-11,3,2097,619,3993
+"Ensemble (median)","Khulna",2026-09-20,2026-10-18,4,2052,500,4109
+"Ensemble (median)","Mymensingh",2026-09-20,2026-09-27,1,620,284,1123
+"Ensemble (median)","Mymensingh",2026-09-20,2026-10-04,2,658,242,1232
+"Ensemble (median)","Mymensingh",2026-09-20,2026-10-11,3,705,201,1290
+"Ensemble (median)","Mymensingh",2026-09-20,2026-10-18,4,690,164,1304
+"Ensemble (median)","Rajshahi",2026-09-20,2026-09-27,1,861,379,1670
+"Ensemble (median)","Rajshahi",2026-09-20,2026-10-04,2,963,340,1971
+"Ensemble (median)","Rajshahi",2026-09-20,2026-10-11,3,993,281,2254
+"Ensemble (median)","Rajshahi",2026-09-20,2026-10-18,4,983,226,2529
+"Ensemble (median)","Rangpur",2026-09-20,2026-09-27,1,419,169,874
+"Ensemble (median)","Rangpur",2026-09-20,2026-10-04,2,443,130,1157
+"Ensemble (median)","Rangpur",2026-09-20,2026-10-11,3,435,104,1238
+"Ensemble (median)","Rangpur",2026-09-20,2026-10-18,4,401,81,1294
+"Ensemble (median)","Sylhet",2026-09-20,2026-09-27,1,54,24,106
+"Ensemble (median)","Sylhet",2026-09-20,2026-10-04,2,56,21,132
+"Ensemble (median)","Sylhet",2026-09-20,2026-10-11,3,55,18,147
+"Ensemble (median)","Sylhet",2026-09-20,2026-10-18,4,60,16,160
+"Last value","Barishal",2026-09-20,2026-09-27,1,1156,,
+"Last value","Barishal",2026-09-20,2026-10-04,2,1156,,
+"Last value","Barishal",2026-09-20,2026-10-11,3,1156,,
+"Last value","Barishal",2026-09-20,2026-10-18,4,1156,,
+"Last value","Chattogram",2026-09-20,2026-09-27,1,1824,,
+"Last value","Chattogram",2026-09-20,2026-10-04,2,1824,,
+"Last value","Chattogram",2026-09-20,2026-10-11,3,1824,,
+"Last value","Chattogram",2026-09-20,2026-10-18,4,1824,,
+"Last value","Dhaka",2026-09-20,2026-09-27,1,4520,,
+"Last value","Dhaka",2026-09-20,2026-10-04,2,4520,,
+"Last value","Dhaka",2026-09-20,2026-10-11,3,4520,,
+"Last value","Dhaka",2026-09-20,2026-10-18,4,4520,,
+"Last value","Khulna",2026-09-20,2026-09-27,1,1814,,
+"Last value","Khulna",2026-09-20,2026-10-04,2,1814,,
+"Last value","Khulna",2026-09-20,2026-10-11,3,1814,,
+"Last value","Khulna",2026-09-20,2026-10-18,4,1814,,
+"Last value","Mymensingh",2026-09-20,2026-09-27,1,600,,
+"Last value","Mymensingh",2026-09-20,2026-10-04,2,600,,
+"Last value","Mymensingh",2026-09-20,2026-10-11,3,600,,
+"Last value","Mymensingh",2026-09-20,2026-10-18,4,600,,
+"Last value","Rajshahi",2026-09-20,2026-09-27,1,788,,
+"Last value","Rajshahi",2026-09-20,2026-10-04,2,788,,
+"Last value","Rajshahi",2026-09-20,2026-10-11,3,788,,
+"Last value","Rajshahi",2026-09-20,2026-10-18,4,788,,
+"Last value","Rangpur",2026-09-20,2026-09-27,1,402,,
+"Last value","Rangpur",2026-09-20,2026-10-04,2,402,,
+"Last value","Rangpur",2026-09-20,2026-10-11,3,402,,
+"Last value","Rangpur",2026-09-20,2026-10-18,4,402,,
+"Last value","Sylhet",2026-09-20,2026-09-27,1,53,,
+"Last value","Sylhet",2026-09-20,2026-10-04,2,53,,
+"Last value","Sylhet",2026-09-20,2026-10-11,3,53,,
+"Last value","Sylhet",2026-09-20,2026-10-18,4,53,,
+"Same week last year","Barishal",2026-09-20,2026-09-27,1,763,,
+"Same week last year","Barishal",2026-09-20,2026-10-04,2,982,,
+"Same week last year","Barishal",2026-09-20,2026-10-11,3,884,,
+"Same week last year","Barishal",2026-09-20,2026-10-18,4,896,,
+"Same week last year","Chattogram",2026-09-20,2026-09-27,1,581,,
+"Same week last year","Chattogram",2026-09-20,2026-10-04,2,578,,
+"Same week last year","Chattogram",2026-09-20,2026-10-11,3,675,,
+"Same week last year","Chattogram",2026-09-20,2026-10-18,4,713,,
+"Same week last year","Dhaka",2026-09-20,2026-09-27,1,1761,,
+"Same week last year","Dhaka",2026-09-20,2026-10-04,2,2323,,
+"Same week last year","Dhaka",2026-09-20,2026-10-11,3,2766,,
+"Same week last year","Dhaka",2026-09-20,2026-10-18,4,2804,,
+"Same week last year","Khulna",2026-09-20,2026-09-27,1,140,,
+"Same week last year","Khulna",2026-09-20,2026-10-04,2,263,,
+"Same week last year","Khulna",2026-09-20,2026-10-11,3,342,,
+"Same week last year","Khulna",2026-09-20,2026-10-18,4,296,,
+"Same week last year","Mymensingh",2026-09-20,2026-09-27,1,183,,
+"Same week last year","Mymensingh",2026-09-20,2026-10-04,2,219,,
+"Same week last year","Mymensingh",2026-09-20,2026-10-11,3,235,,
+"Same week last year","Mymensingh",2026-09-20,2026-10-18,4,305,,
+"Same week last year","Rajshahi",2026-09-20,2026-09-27,1,162,,
+"Same week last year","Rajshahi",2026-09-20,2026-10-04,2,272,,
+"Same week last year","Rajshahi",2026-09-20,2026-10-11,3,267,,
+"Same week last year","Rajshahi",2026-09-20,2026-10-18,4,262,,
+"Same week last year","Rangpur",2026-09-20,2026-09-27,1,53,,
+"Same week last year","Rangpur",2026-09-20,2026-10-04,2,82,,
+"Same week last year","Rangpur",2026-09-20,2026-10-11,3,102,,
+"Same week last year","Rangpur",2026-09-20,2026-10-18,4,104,,
+"Same week last year","Sylhet",2026-09-20,2026-09-27,1,13,,
+"Same week last year","Sylhet",2026-09-20,2026-10-04,2,22,,
+"Same week last year","Sylhet",2026-09-20,2026-10-11,3,22,,
+"Same week last year","Sylhet",2026-09-20,2026-10-18,4,18,,

@@ -1,0 +1,41 @@
+"feature_group","horizon_weeks","share_pct"
+"week of the year",1,35.4
+"week of the year",2,39.2
+"week of the year",3,41.5
+"week of the year",4,40.9
+"recent growth",1,16.1
+"recent growth",2,12.5
+"recent growth",3,8.5
+"recent growth",4,5.6
+"temperature",1,13.9
+"temperature",2,12.5
+"temperature",3,16.3
+"temperature",4,10.7
+"dew point",1,9.2
+"dew point",2,10.2
+"dew point",3,5.1
+"dew point",4,14.1
+"admissions this week",1,8.7
+"admissions this week",2,4.7
+"admissions this week",3,4.6
+"admissions this week",4,3.8
+"same weeks last year",1,7.6
+"same weeks last year",2,10.5
+"same weeks last year",3,8.9
+"same weeks last year",4,8.6
+"admissions 1 to 3 weeks ago",1,6.4
+"admissions 1 to 3 weeks ago",2,7.2
+"admissions 1 to 3 weeks ago",3,9.5
+"admissions 1 to 3 weeks ago",4,10.4
+"rainfall",1,1.7
+"rainfall",2,0.8
+"rainfall",3,3.1
+"rainfall",4,3
+"humidity",1,0.7
+"humidity",2,1.8
+"humidity",3,2.2
+"humidity",4,2.4
+"division",1,0.4
+"division",2,0.6
+"division",3,0.3
+"division",4,0.4

@@ -1,0 +1,5 @@
+,rows,columns,duplicate_keys,missing_cells
+national_daily,1370,4,0,54
+national_weekly,195,8,0,0
+division_weekly,1560,19,0,0
+age_sex,276,5,0,0

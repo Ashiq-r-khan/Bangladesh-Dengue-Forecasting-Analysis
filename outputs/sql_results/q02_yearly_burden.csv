@@ -1,0 +1,5 @@
+year,weeks,partial_year,admitted,deaths,deaths_per_100_admitted,admitted_per_100k,peak_week,peak_week_admitted,change_vs_previous_year_pct
+2023,52,False,316906,1703,0.54,191.9,2023-09-17,20155,
+2024,52,False,100971,572,0.57,61.1,2024-11-03,7891,-68.1
+2025,52,False,102788,417,0.41,62.2,2025-11-02,6835,1.8
+2026,39,True,71949,220,0.31,43.6,2026-09-20,11157,

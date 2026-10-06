@@ -1,0 +1,14 @@
+step,rule,rows_or_cases,detail
+1,kept year-specific charts only,4327,"confirmed_case, death_case, affected_in_division_by_week, death_case_ration_by_week, dengue_affected_by_age_group, dengue_death_by_age_group, dengue_affected_by_gender, dengue_death_by_gender"
+2,removed invalid date in confirmed_case,6,"year 2025, label '01-Jan-70'"
+2,missing report days kept as missing,27,"2023-02-17, 2023-02-21, 2023-02-24, 2023-02-28, 2023-03-03, 2023-03-10, 2023-03-17, 2023-03-24, 2023-03-26, 2023-03-31, 2023-04-03, 2023-04-07, 2023-04-14, 2023-04-15, 2023-04-19, 2023-04-21, 2023-04-22, 2023-04-23, 2023-04-28, 2024-04-10, 2024-06-17, 2024-07-18, 2024-07-19, 2024-07-20, 2024-07-21, 2024-07-22, 2024-07-23"
+3,removed division values with no week label,6,2023: 0; 2024: 2; 2025: 4
+3,dashboard week labels matched to Sunday weeks,2016,"2023: error 0.0%, shared weeks: none; 2024: error 0.69%, shared weeks: none; 2025: error 3.09%, shared weeks: W38, W39; 2026: error 4.66%, shared weeks: none"
+5,Dhaka city admissions estimated from neighbouring days,0,
+5,Barishal replaced by press-release values (weeks fully read),10625,"2023-07-16, 2023-07-23, 2023-07-30, 2023-08-06, 2023-08-13, 2023-08-20, 2023-08-27, 2023-09-03"
+5,Dhaka city corporations added back to Dhaka,91241,press-release weeks: rest of gap; other weeks from 23 Jul 2023: Dhaka city admissions
+5,Barishal leftover above 3% added (weeks without press-release Barishal),1991,"2023-07-09: 596, 2023-10-15: 637, 2023-10-22: 758"
+5,unassigned leftover after repair (2023),791,largest weekly leftover 335
+5,weeks reconciled by pooling runs of neighbouring weeks (difference above 3%),13,"2024-12-22 (-346), 2024-12-29 (+346), 2025-02-23 (-8), 2025-03-02 (+8), 2025-07-13 (+1575), 2025-07-20 (-1575), 2025-12-28 (+192), 2026-01-04 (-189), 2026-01-11 (-35), 2026-01-18 (+35), 2026-02-15 (+6), 2026-08-09 (-1674), 2026-08-16 (+1674)"
+6,"dropped the last, unfinished week",1,data end 2026-10-01
+7,age labels repaired or set to unknown,30111,people; see 02_age_labels.csv

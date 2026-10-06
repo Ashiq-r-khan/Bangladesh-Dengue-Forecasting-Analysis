@@ -1,0 +1,10 @@
+Rank by error in 2025: XGBoost (53.1), Random forest (57.4), Ensemble (median) (60.7), Last value (90.6), ETS (99.1), ARIMA with Fourier terms (105.4), Same week last year (118.9), Negative binomial (142.3)
+Rank by error in 2026: ARIMA with Fourier terms (44.3), Ensemble (median) (49.3), ETS (58.4), Negative binomial (61.1), XGBoost (61.6), Random forest (70.1), Last value (96.5), Same week last year (141.3)
+Beat the last value in both years: Ensemble (median), XGBoost, Random forest
+Diebold-Mariano, all horizons. 2025: clearly better than the last value: XGBoost; clearly worse: none. 2026: clearly better than the last value: XGBoost, ARIMA with Fourier terms, ETS, Negative binomial, Ensemble (median); clearly worse: none
+Clearly better than the last value in both years: XGBoost
+Head to head: XGBoost against ARIMA with Fourier terms in 2025: no clear difference (p = 0.053); XGBoost against ARIMA with Fourier terms in 2026: no clear difference (p = 0.15); Ensemble (median) against XGBoost in 2025: no clear difference (p = 0.27); Ensemble (median) against XGBoost in 2026: Ensemble (median) better (p = 0.04); Ensemble (median) against ARIMA with Fourier terms in 2025: Ensemble (median) better (p = 0.036); Ensemble (median) against ARIMA with Fourier terms in 2026: no clear difference (p = 0.56)
+Lowest weighted interval score: 2025: XGBoost (43.0), 2026: XGBoost (39.2)
+Share inside the 80% range, all horizons: 2025: XGBoost 87%, ARIMA with Fourier terms 86%, ETS 87%, Negative binomial 90%, Ensemble (median) 90%; 2026: XGBoost 82%, ARIMA with Fourier terms 84%, ETS 83%, Negative binomial 89%, Ensemble (median) 86%
+2025 peak, four weeks ahead (median weeks late, size against actual): XGBoost +1 weeks, x0.81; Random forest +0 weeks, x0.98; ARIMA with Fourier terms -10 weeks, x1.27; ETS +3 weeks, x1.31; Negative binomial -10 weeks, x1.34; Ensemble (median) -2 weeks, x0.84
+Next four weeks, national, lowest to highest of the five models: 27 Sept: 11,040 to 12,312; 04 Oct: 10,536 to 13,424; 11 Oct: 10,038 to 14,498; 18 Oct: 9,161 to 15,529

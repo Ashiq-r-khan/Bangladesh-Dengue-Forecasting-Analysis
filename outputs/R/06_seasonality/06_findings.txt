@@ -1,0 +1,8 @@
+STL, Bangladesh: seasonal strength 0.82, trend strength 0.05, seasonal peak in week 45 and low in week 13, peak about 160 times the low
+Seasonal strength by division: Dhaka 0.83, Chattogram 0.81, Barishal 0.71, Khulna 0.84, Rajshahi 0.83, Mymensingh 0.80, Rangpur 0.80, Sylhet 0.58
+National season (1,000 a week): 2023: onset 02 Jul, peak 17 Sept at 20,155, 27 weeks; 2024: onset 28 Jul, peak 03 Nov at 7,891, 21 weeks; 2025: onset 15 Jun, peak 02 Nov at 6,835, 27 weeks; 2026: onset 05 Jul, highest so far 20 Sept at 11,157, 12 weeks so far
+Earliest onset among divisions: 2023: Dhaka (week 22); 2024: Dhaka, Chattogram, Barishal (week 30); 2025: Barishal (week 15); 2026: Barishal (week 23)
+No sustained season: Rangpur (2025); Sylhet (2024, 2025, 2026)
+Middle of the national season (half of the year's admissions reached): 2023: week 37, 2024: week 43, 2025: week 41; width from 10% to 90%: 2023: 15 weeks, 2024: 14 weeks, 2025: 21 weeks
+Middle of the season against Dhaka, all divisions and complete years: median +0 weeks, range -5 to +5
+National onset week at 500, 1,000 and 2,000 a week: 2023: 22/27/27, 2024: 30/31/36, 2025: 23/25/26, 2026: 25/28/29; 2024 had the latest onset at every threshold; the earliest year depends on the threshold

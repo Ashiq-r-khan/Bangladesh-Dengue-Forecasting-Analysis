@@ -1,0 +1,8 @@
+Residual autocorrelation: M1 weather only 0.79, M2 + season and year 0.69, M3 + last week's admissions 0.05 (intervals can be trusted only near 0)
+Cumulative relative risk against typical weeks, M1 weather only: temperature low 0.050 (0.028 to 0.090), temperature high 1.26 (0.99 to 1.60), rainfall low 0.39 (0.29 to 0.52), rainfall high 9.46 (5.62 to 15.90)
+Cumulative relative risk against typical weeks, M2 + season and year: temperature low 0.017 (0.004 to 0.069), temperature high 1.46 (0.92 to 2.32), rainfall low 0.42 (0.24 to 0.70), rainfall high 2.57 (1.05 to 6.30)
+Cumulative relative risk against typical weeks, M3 + last week's admissions: temperature low 0.23 (0.093 to 0.57), temperature high 1.14 (0.85 to 1.54), rainfall low 0.64 (0.46 to 0.90), rainfall high 1.17 (0.66 to 2.07)
+Lag with the strongest single-week effect, M2 + season and year: temperature low week 5 weeks (0.54, 0.47 to 0.62), temperature high week 12 weeks (0.93, 0.85 to 1.01), rainfall low week 6 weeks (0.88, 0.83 to 0.93), rainfall high week 5 weeks (1.21, 1.10 to 1.32)
+Lag with the strongest single-week effect, M3 + last week's admissions: temperature low week 0 weeks (0.75, 0.56 to 1.00), temperature high week 0 weeks (1.08, 0.98 to 1.18), rainfall low week 5 weeks (0.95, 0.92 to 0.99), rainfall high week 2 weeks (1.06, 0.99 to 1.14)
+Across 7 model choices: rainfall high ranges 0.70 to 2.26, direction changes, clear in 1 of 6; rainfall low ranges 0.50 to 0.75, same direction, clear in 4 of 6; temperature high ranges 0.75 to 1.18, direction changes, clear in 0 of 7; temperature low ranges 0.12 to 0.49, same direction, clear in 5 of 7
+Holds across choices: rainfall low, temperature low. Not firm: rainfall high, temperature high

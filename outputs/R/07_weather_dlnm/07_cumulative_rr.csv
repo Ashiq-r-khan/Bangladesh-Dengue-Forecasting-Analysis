@@ -1,0 +1,13 @@
+"model","weather","week","level","typical","rr","lower","upper","clear"
+"M1 weather only","temperature","low",19.13,27.0714285714286,0.0498,0.0275,0.0903,TRUE
+"M1 weather only","temperature","high",29.5,27.0714285714286,1.26,0.994,1.6,FALSE
+"M1 weather only","rainfall","low",0,20.35,0.391,0.291,0.525,TRUE
+"M1 weather only","rainfall","high",124.88,20.35,9.46,5.62,15.9,TRUE
+"M2 + season and year","temperature","low",19.13,27.0714285714286,0.0174,0.00437,0.069,TRUE
+"M2 + season and year","temperature","high",29.5,27.0714285714286,1.46,0.916,2.32,FALSE
+"M2 + season and year","rainfall","low",0,20.35,0.416,0.245,0.705,TRUE
+"M2 + season and year","rainfall","high",124.88,20.35,2.57,1.05,6.3,TRUE
+"M3 + last week's admissions","temperature","low",19.13,27.0714285714286,0.231,0.0934,0.571,TRUE
+"M3 + last week's admissions","temperature","high",29.5,27.0714285714286,1.14,0.851,1.54,FALSE
+"M3 + last week's admissions","rainfall","low",0,20.35,0.643,0.459,0.9,TRUE
+"M3 + last week's admissions","rainfall","high",124.88,20.35,1.17,0.656,2.07,FALSE

@@ -1,0 +1,4 @@
+,weeks,ADF p (small = stable),KPSS p (small = drifting),reading
+log admissions,156,0.0,0.1,stable
+change from last week,155,0.002,0.1,stable
+change from same week last year,104,0.036,0.1,stable

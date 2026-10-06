@@ -1,0 +1,5 @@
+year,onset_week,onset_epi_week,peak_week,peak_epi_week,peak_admitted,weeks_onset_to_peak,last_season_week,season_weeks,largest_weekly_rise,season_still_running
+2023,2023-07-02,27,2023-09-17,38,20155,11,2023-12-17,27,4491,False
+2024,2024-07-28,31,2024-11-03,45,7891,14,2024-12-15,21,1345,False
+2025,2025-06-15,25,2025-11-02,45,6835,20,2025-12-14,27,1086,False
+2026,2026-07-05,28,2026-09-20,39,11157,11,2026-09-20,12,1950,True

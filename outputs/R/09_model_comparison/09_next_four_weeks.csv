@@ -1,0 +1,9 @@
+"model","27 Sept","04 Oct","11 Oct","18 Oct"
+"XGBoost",11695,12949,13248,13638
+"Random forest",11695,12038,11683,10537
+"ARIMA with Fourier terms",11692,12100,11881,11085
+"ETS",12312,13424,14498,15529
+"Negative binomial",11040,10536,10038,9161
+"Ensemble (median)",11612,12673,13097,12499
+"Last value",11157,11157,11157,11157
+"Same week last year",3656,4741,5293,5398

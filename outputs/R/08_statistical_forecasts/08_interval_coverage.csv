@@ -1,0 +1,25 @@
+"model","split","horizon_weeks","inside_pct","above_pct","below_pct","median_width"
+"ARIMA with Fourier terms","validation",1,88,6.5,5.5,57.3
+"ARIMA with Fourier terms","validation",2,85.3,6.7,7.9,77.4
+"ARIMA with Fourier terms","validation",3,84.4,7,8.7,84.3
+"ARIMA with Fourier terms","validation",4,84.1,7.9,7.9,96.6
+"ARIMA with Fourier terms","test",1,83,9,8,31.5
+"ARIMA with Fourier terms","test",2,82.4,9.9,7.7,40
+"ARIMA with Fourier terms","test",3,83.7,9.6,6.7,47.2
+"ARIMA with Fourier terms","test",4,84.3,9.3,6.4,49.7
+"ETS","validation",1,88.5,6.7,4.8,64.1
+"ETS","validation",2,85.8,7.7,6.5,95.2
+"ETS","validation",3,86.3,6.7,7,124
+"ETS","validation",4,85.8,6.2,7.9,155.3
+"ETS","test",1,83.3,9.3,7.4,34.5
+"ETS","test",2,82.1,10.3,7.7,45.4
+"ETS","test",3,83.7,9.6,6.7,58.2
+"ETS","test",4,81.4,9,9.6,71.9
+"Negative binomial","validation",1,91.6,6.5,1.9,56
+"Negative binomial","validation",2,92.1,7,1,75
+"Negative binomial","validation",3,89.4,8.7,1.9,83.5
+"Negative binomial","validation",4,88.2,9.9,1.9,95
+"Negative binomial","test",1,88.1,8.3,3.5,33
+"Negative binomial","test",2,89.7,8.3,1.9,41.5
+"Negative binomial","test",3,89.1,9.3,1.6,41.5
+"Negative binomial","test",4,87.5,9.3,3.2,50

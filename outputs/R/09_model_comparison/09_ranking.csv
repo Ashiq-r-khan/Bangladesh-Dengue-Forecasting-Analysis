@@ -1,0 +1,9 @@
+"model","mae_2025","mae_2026","rank_2025","rank_2026","better_than_last_value_pct_2025","better_than_last_value_pct_2026","mean_of_years","beats_last_value_both_years"
+"Ensemble (median)",60.7,49.3,3,2,33.1,48.9,55,TRUE
+"XGBoost",53.1,61.6,1,5,41.4,36.1,57.4,TRUE
+"Random forest",57.4,70.1,2,6,36.7,27.3,63.8,TRUE
+"ARIMA with Fourier terms",105.4,44.3,6,1,-16.3,54.1,74.9,FALSE
+"ETS",99.1,58.4,5,3,-9.3,39.5,78.7,FALSE
+"Last value",90.6,96.5,4,7,0,0,93.6,FALSE
+"Negative binomial",142.3,61.1,8,4,-57,36.7,101.7,FALSE
+"Same week last year",118.9,141.3,7,8,-31.2,-46.4,130.1,FALSE

@@ -1,0 +1,5 @@
+"weather","weather_label","unit"
+"temperature","Temperature","degrees C, weekly mean"
+"rainfall","Rainfall","mm per week"
+"humidity","Relative humidity","%, weekly mean"
+"dew_point","Dew point","degrees C, weekly mean"

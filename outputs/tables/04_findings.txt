@@ -1,0 +1,12 @@
+Weekly admissions range from 8 to 20,155; season peaks by year: 2023: 20,155 (week of 17 Sep), 2024: 7,891 (week of 03 Nov), 2025: 6,835 (week of 02 Nov), 2026: 11,157 (week of 20 Sep)
+Cumulative admissions to week 39: 2023: 199,239, 2024: 28,668, 2025: 45,550, 2026: 71,949
+Stationarity (2023 to 2025): log admissions: stable; change from last week: stable; change from same week last year: stable
+Variance to mean ratio per division-year: 14 to 4,628 (Poisson would be 1)
+Highest weekly rate: 28.3 per 100,000 in Barishal, week of 10 Sep 2023
+Dhaka division's share of national admissions: 2023: 53.5%, 2024: 57.5%, 2025: 47.8%, 2026: 40.3% (population share 26.8%)
+Weeks after Dhaka at which each division matches best (2023 to 2025): Barishal: 0, Khulna: +1, Chattogram: 0, Rajshahi: +1, Mymensingh: +1, Rangpur: 0, Sylhet: +1
+Admissions 2023 to 2026: 40% aged 16 to 30, 61% male
+Women's share of admissions and of deaths: 2023: 40% and 57%, 2024: 37% and 51%, 2025: 37% and 48%, 2026: 38% and 52%
+Average year (2023 to 2025): admissions peak in week 45; weeks in the upper half of the yearly range: temperature: 10 to 46, rainfall: 20 to 40, dew point: 14 to 45, humidity: 20 to 45
+Strongest weather lag after removing the yearly cycle: dew point: 6 weeks (r = 0.12), humidity: 7 weeks (r = 0.11), rainfall: 6 weeks (r = 0.02), temperature: 2 weeks (r = 0.09)
+Correlation of log admissions with its own past (median over divisions): 1 week ago: 0.96, 2 weeks ago: 0.94, 3 weeks ago: 0.90, 4 weeks ago: 0.85, 8 weeks ago: 0.57, 52 weeks ago: 0.79

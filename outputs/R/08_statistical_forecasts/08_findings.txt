@@ -1,0 +1,10 @@
+Differencing, KPSS on the series with the season removed: one difference in 6 of 8 divisions (none in Khulna, Mymensingh); ADF gives the same d in 6 of 8
+AIC, AICc and BIC choose the same order in 2 of 8 divisions; the order used is the AICc one. BIC prefers a smaller model in 5: Barishal (0,1,0), Chattogram (0,1,1), Dhaka (0,1,0), Mymensingh (1,0,0), Rangpur (0,1,1). In 4 of these the smaller model is within 2 AICc points, so the data cannot tell the two apart
+ARIMA orders (p,d,q): Barishal (2,1,0), Chattogram (3,1,1), Dhaka (2,1,2), Khulna (2,0,0), Mymensingh (2,0,0), Rajshahi (1,1,0), Rangpur (2,1,0), Sylhet (0,1,1); residuals pass the Ljung-Box test in 8 of 8 divisions
+MAE validation, 1 to 4 weeks ahead: ARIMA with Fourier terms: 56.2, 90.8, 121.4, 153.4; ETS: 50.2, 81.1, 114.8, 150.1; Negative binomial: 61.8, 117.6, 172.3, 217.3; Last value: 46.3, 76.5, 105.7, 134.1; Same week last year: 118.9, 118.9, 118.9, 118.9
+MAE test, 1 to 4 weeks ahead: ARIMA with Fourier terms: 31.1, 40.8, 48.9, 56.3; ETS: 34.0, 49.8, 64.3, 85.5; Negative binomial: 38.1, 56.2, 68.8, 81.2; Last value: 44.1, 78.4, 114.6, 148.9; Same week last year: 141.3, 141.3, 141.3, 141.3
+Error against repeating the latest week, test year 2026, all horizons: ARIMA with Fourier terms: 54% better (bias -11.3), ETS: 40% better (bias -25.3), Negative binomial: 37% better (bias +10.3)
+Error against repeating the latest week, validation year 2025, all horizons: ARIMA with Fourier terms: 16% worse (bias +14.4), ETS: 9% worse (bias +35.9), Negative binomial: 57% worse (bias +67.9)
+Divisions where ARIMA with Fourier terms beats the last value in 2026: 7 of 8
+Share inside the 80% range in 2026, 1 to 4 weeks ahead: ARIMA with Fourier terms: 83%, 82%, 84%, 84%; ETS: 83%, 82%, 84%, 81%; Negative binomial: 88%, 90%, 89%, 88%
+National forecast for the next four weeks: ARIMA with Fourier terms: 11,693, 12,100, 11,881, 11,085; ETS: 12,311, 13,424, 14,499, 15,529; Negative binomial: 11,040, 10,536, 10,038, 9,161

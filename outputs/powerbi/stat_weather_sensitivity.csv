@@ -1,0 +1,8 @@
+"choice","AIC","temperature low","temperature high","rainfall low","rainfall high","humidity low","humidity high"
+"main model as fitted",13617,"0.23 (0.093 to 0.57)","1.14 (0.85 to 1.54)","0.64 (0.46 to 0.90)","1.17 (0.66 to 2.07)",,
+"lags 0 to 8 weeks",13629,"0.38 (0.19 to 0.74)","1.00 (0.80 to 1.26)","0.75 (0.58 to 0.96)","1.29 (0.86 to 1.94)",,
+"lags 0 to 16 weeks",13591,"0.12 (0.039 to 0.38)","1.18 (0.81 to 1.72)","0.70 (0.46 to 1.07)","0.70 (0.33 to 1.47)",,
+"simpler season (one wave)",13629,"0.38 (0.24 to 0.61)","1.03 (0.80 to 1.32)","0.64 (0.48 to 0.85)","1.20 (0.70 to 2.06)",,
+"finer season (three waves)",13608,"0.22 (0.086 to 0.56)","0.97 (0.71 to 1.33)","0.75 (0.53 to 1.07)","0.85 (0.47 to 1.56)",,
+"humidity in place of rainfall",13571,"0.49 (0.16 to 1.47)","0.75 (0.51 to 1.09)",,,"1.23 (0.84 to 1.82)","0.41 (0.26 to 0.63)"
+"all three weather variables",13567,"0.44 (0.15 to 1.34)","0.83 (0.56 to 1.22)","0.50 (0.34 to 0.73)","2.26 (1.14 to 4.47)","1.68 (1.10 to 2.56)","0.28 (0.16 to 0.49)"

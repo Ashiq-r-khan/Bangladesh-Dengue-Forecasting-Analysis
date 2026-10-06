@@ -1,0 +1,4 @@
+"level","temperature","rainfall","humidity"
+"low (10%)",19.1,0,66.1
+"typical (50%)",27.1,20.4,80.2
+"high (90%)",29.5,124.9,88

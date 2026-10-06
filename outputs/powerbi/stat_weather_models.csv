@@ -1,0 +1,4 @@
+"model","observations","parameters","AIC","theta","residual_autocorrelation"
+"M1 weather only",1552,32,15206,0.98,0.79
+"M2 + season and year",1552,88,14696,1.61,0.69
+"M3 + last week's admissions",1552,89,13617,4.64,0.05
