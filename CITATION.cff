@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: If you use this data, the code or the results, please cite this repository and credit DGHS as the original source of the counts.
+title: "Bangladesh Dengue Forecasting Analysis: weekly division-level hospital admissions, 2023 to 2026"
+type: dataset
+authors:
+  - family-names: Khan
+    given-names: Md. Ashiqur Rahman
+    affiliation: Mawlana Bhashani Science and Technology University
+date-released: 2026-10-06
+url: https://github.com/Ashiq-r-khan/Bangladesh-Dengue-Forecasting-Analysis
+repository-code: https://github.com/Ashiq-r-khan/Bangladesh-Dengue-Forecasting-Analysis
+abstract: >-
+  Weekly dengue hospital admissions for the eight divisions of Bangladesh,
+  January 2023 to September 2026, compiled from the DGHS Dengue Dynamic
+  Dashboard. 119 of the 1,560 division-weeks carry a corrected value and are
+  flagged. The repository also has the cleaning log, the code, the forecasts
+  and the report.
+keywords:
+  - dengue
+  - Bangladesh
+  - hospital admissions
+  - surveillance data
+  - time series forecasting
+references:
+  - type: website
+    title: Dengue Dynamic Dashboard
+    authors:
+      - name: Directorate General of Health Services (DGHS), Health Emergency Operation Center and Control Room
+    url: https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php
+    date-accessed: 2026-10-01
+    notes: Original source of the dengue counts.
+  - type: website
+    title: Open-Meteo historical weather API (ERA5 reanalysis)
+    authors:
+      - name: Open-Meteo
+    url: https://open-meteo.com/
+    date-accessed: 2026-10-01
+    notes: Source of the weather data, licensed under CC BY 4.0.

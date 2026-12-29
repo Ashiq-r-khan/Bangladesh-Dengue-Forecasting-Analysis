@@ -221,6 +221,7 @@ Bangladesh Dengue Forecasting Project/
 ├── Bangladesh Dengue Forecasting Analysis Report.pdf
 ├── Dengue Dashboard.pbix
 ├── Dengue Dashboard.pdf
+├── CITATION.cff
 └── requirements.txt
 ```
 
@@ -249,6 +250,34 @@ Bangladesh Dengue Forecasting Project/
 - Directorate General of Health Services (DGHS), Health Emergency Operation Center and Control Room. [Dengue Dynamic Dashboard](https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php), 2023 to 2026, and the daily dengue press releases of 2023. Downloaded 1 October 2026.
 - [Open-Meteo](https://open-meteo.com/) historical weather API (ERA5 reanalysis), 1 September 2022 to 24 September 2026. Weather data by Open-Meteo.com, licensed under CC BY 4.0.
 - Bangladesh Bureau of Statistics. Population and Housing Census 2022, enumerated population by division.
+
+## Citation and use
+
+If you use the data, the code or the results in your own work, please cite this repository:
+
+> Khan, M. A. R. (2026). *Bangladesh Dengue Forecasting Analysis: weekly division-level hospital admissions, 2023 to 2026* [Data set and code]. GitHub. https://github.com/Ashiq-r-khan/Bangladesh-Dengue-Forecasting-Analysis
+
+GitHub can also export it from [`CITATION.cff`](CITATION.cff), through "Cite this repository" on the repo page. Add the date you downloaded the data, because I may correct it later.
+
+**Credit DGHS too.** The original counts are theirs. Cite the Dengue Dynamic Dashboard listed under [Data](#data).
+
+**Say which admissions column you used.** [`outputs/powerbi/fact_division_week.csv`](outputs/powerbi/fact_division_week.csv) has both versions:
+
+| Column | What it holds |
+|---|---|
+| `admitted` | Weekly admissions after my corrections |
+| `admitted_dashboard` | Weekly admissions from the DGHS dashboard, before my corrections |
+| `adjusted` | `TRUE` for the 119 of 1,560 rows where the two differ |
+
+If you use `admitted`, please describe the corrections in your methods. The 35 corrected rows of 2023 are Dhaka and Barishal estimates, rebuilt mostly from the DGHS daily press releases. The other 84, from 2024 to 2026, are neighbouring weeks where I moved admissions between weeks to match the national daily data. A sentence like this is enough:
+
+> We used the weekly division-level dengue admissions compiled by Md. Ashiqur Rahman Khan [1] from the DGHS Dengue Dynamic Dashboard [2]. We used the corrected series, in which 119 of 1,560 division-weeks were adjusted using DGHS press releases and national daily counts.
+
+**If you build on the forecasts or the method,** please cite the [report](Bangladesh%20Dengue%20Forecasting%20Analysis%20Report.pdf) as well, and say what you changed or added.
+
+**Link here, please do not upload a separate copy.** If I fix something, readers will then find the corrected version. The same file also has weather columns from Open-Meteo, which need their own credit under CC BY 4.0.
+
+**Licence.** I have not chosen a formal licence for this repository yet. If you want to use the data and are not sure about something, email me at the address below.
 
 ## Author
 
